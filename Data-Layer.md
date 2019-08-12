@@ -1,6 +1,7 @@
 In many animations, it's handy to know _where_ things are.  Where is a player's footstep?  Where is their hand?  Where was their previous frame's location compared to the current location?  Now you can define such data points in your Aseprite animation project itself, rather than trying to figure it out in Unity. This might save you tremendous amounts of time, help create more complex animations, and let your characters interact in more realistic ways.
 
 In the following example I've set up a few `@data()` layers to track some data in each frame.
+
 [[https://github.com/marcpeterson/MetaSpritePlus/raw/master/Images/aseprite-data-layers.png]]  
 
 `@pivot` defines where the sprite should be located in relation to the game object's pivot.  
@@ -25,13 +26,17 @@ Some data is automatically created for you:
 The following example shows data for the `@data("l foot pos")`.
 
 [[https://github.com/marcpeterson/MetaSpritePlus/raw/master/Images/data-l-foot-pos.png]]  
-Explanation:
+
+**Explanation:**
+* Size: This is used by the serializable dictionary to define how many entries are in the list.  It should not be changed unless you are manually adding/removing entries. Note: this does _not_ represent the number of frames in the animation clip.  If you do not have any data in a frame, then that frame will be skipped in this list.
 * Frames: Each frame of data.  This will have an Element for each frame in the Aseprite data layer that has one or more pixels defined.
 * Frames->Size: how many Elements are defined.
 * Frames->Element: Elements are numbered starting at 0, regardless of the frame.  The number N does _not_ correspond to the frame of animation.
 * Frames->Element->Frame: Which frame this represents.  I _highly_ recommend starting your Aseprite animation on frame zero.
 * Frames->Element->Coords: This contains the list of data points.  Note the values are not in pixels, but in the format Unity likes to store sprite pivot data.  Imagine your sprite has one unit of width and height (regardless of its actual dimensions).  These coordinates are the percent from the bottom left of the sprite, within its 1x1 unit.  
-_Why not pixels?_ you ask.  Good question.  Because if your sprite is ever stretched or transformed, then this value is still valid.  With pixels you'd have to convert to sprite-space, transform them, then convert back to world space.  And this keeps things aligned with Unity.
+
+_Why not store coordinates as pixels?_  
+Good question.  Because if your sprite is ever stretched or transformed, then this value is still valid.  With pixels you'd have to convert to sprite-space, transform them, then convert back to world space.  Defining sprite coordinates the same way Unity defines pivot coordinates keep everything aligned.
 
 # AnimData.cs
 The AnimData file defines all the data structures needed to be able to serialize this data.  Unfortunately it has extra nesting because you cannot directly serialize a Dictionary.  Instead you have to serialize an object that contains a Dictionary.  So serializing a Dictionary of Dictionaries, we need layers of objects.  If someone figures out a better way, I'm all ears...  
