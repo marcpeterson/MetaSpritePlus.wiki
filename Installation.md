@@ -4,7 +4,7 @@ You'll need the [Serialized Dictionary Lite](https://assetstore.unity.com/packag
 
 # Installation
 
-I describe two ways to install this tool.
+Here are two ways to install this tool, based on whether you're interested in contibuting/forking it or just using it.
 
 ## The Easy Way
 
