@@ -51,3 +51,11 @@ Usage: Create an animation event at the given frames with an optional parameter 
 ## 3.4 @sub and @subTarget Action
 
 Those actions are related to sub image generation. Refer to [Sub Image](/WeAthFoLD/MetaSprite/wiki/SubImage) for more details.
+
+## 3.5 @pivot Action
+
+Defines the sprite's pivot using the pixel(s) in the frame.  If more than one pixel is in the frame, then the average of all of them is used (not-recommended).
+
+## 3.6 @data Action
+
+Define data pixels and have them import into a data structure you can access during runtime.  See its [documentation](https://github.com/marcpeterson/MetaSpritePlus/wiki/Data-Layer).
