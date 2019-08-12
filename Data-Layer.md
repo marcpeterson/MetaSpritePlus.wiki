@@ -1,4 +1,4 @@
-In many animations, it's handy to know _where_ things are.  Where is a player's footstep?  Where is their hand?  Where was their previous frame's location compared to the current location?  Now you can define such data points in your Aesprite animation project itself, rather than trying to figure it out in Unity. This might save you tremendous amounts of time, help create more complex animations, and let your characters interact in more realistic ways.
+In many animations, it's handy to know _where_ things are.  Where is a player's footstep?  Where is their hand?  Where was their previous frame's location compared to the current location?  Now you can define such data points in your Aseprite animation project itself, rather than trying to figure it out in Unity. This might save you tremendous amounts of time, help create more complex animations, and let your characters interact in more realistic ways.
 
 In the following example I've set up a few `@data()` layers to track some data in each frame.
 [[https://github.com/marcpeterson/MetaSpritePlus/raw/master/Images/aseprite-data-layers.png]]  
@@ -26,10 +26,10 @@ The following example shows data for the `@data("l foot pos")`.
 
 [[https://github.com/marcpeterson/MetaSpritePlus/raw/master/Images/data-l-foot-pos.png]]  
 Explanation:
-* Frames: Each frame of data.  This will have an Element for each frame in the Aesprite data layer that has one or more pixels defined.
+* Frames: Each frame of data.  This will have an Element for each frame in the Aseprite data layer that has one or more pixels defined.
 * Frames->Size: how many Elements are defined.
 * Frames->Element: Elements are numbered starting at 0, regardless of the frame.  The number N does _not_ correspond to the frame of animation.
-* Frames->Element->Frame: Which frame this represents.  I _highly_ recommend starting your Aesprite animation on frame zero.
+* Frames->Element->Frame: Which frame this represents.  I _highly_ recommend starting your Aseprite animation on frame zero.
 * Frames->Element->Coords: This contains the list of data points.  Note the values are not in pixels, but in the format Unity likes to store sprite pivot data.  Imagine your sprite has one unit of width and height (regardless of its actual dimensions).  These coordinates are the percent from the bottom left of the sprite, within its 1x1 unit.  
 _Why not pixels?_ you ask.  Good question.  Because if your sprite is ever stretched or transformed, then this value is still valid.  With pixels you'd have to convert to sprite-space, transform them, then convert back to world space.  And this keeps things aligned with Unity.
 
