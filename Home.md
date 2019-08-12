@@ -12,5 +12,5 @@ MetaSpritePlus adds a "data" importer. This lets you define Aseprite layers as a
 
 ## Other changes from MetaSprite
 * Added code comments to help clarify what's happening.  This may help other developers add their own layer processing.
-* Added option to change a pixel's location in world space.  Instead of bottom-left, representing its position in the center is more useful, especially if you flip sprites and use data-layer positions.
+* Added option to change a pixel's location in world space.  Instead of bottom-left, representing its position in the center is more useful, especially if you flip sprites and do math or comparisons between data layer coordinates.
 
