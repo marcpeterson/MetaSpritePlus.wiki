@@ -8,7 +8,7 @@ Please note that this fork is a work-in-progress.  Although the data layer seems
 
 ## Main differences from MetaSprite
 
-MetaSpritePlus adds a "data" importer. This lets you define Asesprite layers as a "data" layer.  Any pixels in each frame of that layer are saved to storage as coordinates within that sprite, which can then be accessed during gameplay.  For instance, you could define a character's footsteps and emit dust particles on specific frames of animation, precisely at the pixels defined in a data layer.  Some methods are included to help extract and use this data.
+MetaSpritePlus adds a "data" importer. This lets you define Aseprite layers as a "data" layer.  Any pixels in each frame of that layer are saved to storage as coordinates within that sprite, which can then be accessed during gameplay.  For instance, you could define a character's footsteps and emit dust particles on specific frames of animation, precisely at the pixels defined in a data layer.  Some methods are included to help extract and use this data.
 
 ## Other changes from MetaSprite
 * Added code comments to help clarify what's happening.  This may help other developers add their own layer processing.
