@@ -14,3 +14,7 @@ MetaSpritePlus adds a "data" importer. This lets you define Aseprite layers as a
 * Added code comments to help clarify what's happening.  This may help other developers add their own layer processing.
 * Added option to change a pixel's location in world space.  Instead of bottom-left, representing its position in the center is more useful, especially if you flip sprites and do math or comparisons between data layer coordinates.
 
+## Coming soon
+* Split sprites by target
+* Automatically trigger event on each frame with the frame number
+* Can use @config("animator-layer") to target the animation clip to a layer within the animator state machine.
