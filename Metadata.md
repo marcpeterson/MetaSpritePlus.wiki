@@ -1,4 +1,4 @@
-You can use specially named layers and frame tags to make MetaSprite perform certain special actions in the importer. Those features are called **metadata feature**. Example of an aseprite file using several metadata features:
+You can use specially named layers and frame tags to make MetaSpritePlus perform certain special actions in the importer. Those features are called **metadata feature**. Example of an aseprite file using several metadata features:
 
 [[https://github.com/WeAthFoLD/MetaSprite/blob/master/Images/MetadataExample.png]]
 
@@ -48,11 +48,11 @@ Layer syntax: `@event("messageName" [, param])`
 
 Usage: Create an animation event at the given frames with an optional parameter to send. Only frames that have any pixels actually drawn are included.
 
-## 3.4 @sub and @subTarget Action
+## 3.4 @sub and @subTarget Action (soon deprecated)
 
 Those actions are related to sub image generation. Refer to [Sub Image](/WeAthFoLD/MetaSprite/wiki/SubImage) for more details.
 
-## 3.5 @pivot Action
+## 3.5 @pivot Action (soon per sprite target)
 
 Defines the sprite's pivot using the pixel(s) in the frame.  If more than one pixel is in the frame, then the average of all of them is used (not-recommended).
 
